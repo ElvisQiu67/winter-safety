@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#a80000">
+<title>寒假安全提醒</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 8vw 7vw;
+    background:
+      radial-gradient(circle at 50% 30%, rgba(255, 170, 60, 0.18), transparent 55%),
+      linear-gradient(150deg, #c40000 0%, #a00000 45%, #6b0000 100%);
+    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    color: #ffffff;
+    text-align: center;
+    overflow: hidden;
+  }
+  main { max-width: none; }
+  p.slogan {
+    font-size: clamp(28px, 7.6vw, 84px);
+    font-weight: 800;
+    line-height: 1.6;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  }
+  p.slogan .hl { color: #ffd54f; }
+  @media (prefers-reduced-motion: no-preference) {
+    p.slogan { animation: fadeIn 0.9s ease-out both; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.98); }
+      to   { opacity: 1; transform: none; }
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="slogan">
+    <span class="hl">寒假严防诈骗</span>，<br>
+    注意人身财产安全，<br>
+    <span class="hl">不点击不明链接</span>，<br>
+    <span class="hl">不扫描不明二维码</span>
+  </p>
+</main>
+</body>
+</html>
